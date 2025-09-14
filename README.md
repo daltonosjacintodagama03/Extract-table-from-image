@@ -1,2 +1,13 @@
 # Extract-table-from-image
-Simple API to extract tables from images using Tesseract + FastAPI.
+API simples para extrair tabelas de imagens usando Tesseract + FastAPI.
+
+## Instalação local
+```bash
+git clone https://github.com/seu-usuario/Hackathon-RCS.git
+cd Hackathon-RCS
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+sudo apt install tesseract-ocr
+uvicorn app.main:app --reload
+
